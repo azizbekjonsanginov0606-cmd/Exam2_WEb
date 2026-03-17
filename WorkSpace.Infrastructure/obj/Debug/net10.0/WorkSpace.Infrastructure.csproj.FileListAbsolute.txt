@@ -1,0 +1,15 @@
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/bin/Debug/net10.0/WorkSpace.Infrastructure.deps.json
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/bin/Debug/net10.0/WorkSpace.Infrastructure.dll
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/bin/Debug/net10.0/WorkSpace.Infrastructure.pdb
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/bin/Debug/net10.0/WorkSpace.Domain.dll
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/bin/Debug/net10.0/WorkSpace.Domain.pdb
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/obj/Debug/net10.0/WorkSpace.Infrastructure.csproj.AssemblyReference.cache
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/obj/Debug/net10.0/WorkSpace.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/obj/Debug/net10.0/WorkSpace.Infrastructure.AssemblyInfoInputs.cache
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/obj/Debug/net10.0/WorkSpace.Infrastructure.AssemblyInfo.cs
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/obj/Debug/net10.0/WorkSpace.Infrastructure.csproj.CoreCompileInputs.cache
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/obj/Debug/net10.0/WorkSpac.1CD1C7EA.Up2Date
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/obj/Debug/net10.0/WorkSpace.Infrastructure.dll
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/obj/Debug/net10.0/refint/WorkSpace.Infrastructure.dll
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/obj/Debug/net10.0/WorkSpace.Infrastructure.pdb
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/obj/Debug/net10.0/ref/WorkSpace.Infrastructure.dll

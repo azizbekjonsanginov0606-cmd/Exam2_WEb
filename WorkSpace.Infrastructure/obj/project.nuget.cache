@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "dgSpecHash": "i/UW6tZoLX0=",
+  "success": true,
+  "projectFilePath": "/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/WorkSpace.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "/home/hacker/.nuget/packages/dapper/2.1.72/dapper.2.1.72.nupkg.sha512",
+    "/home/hacker/.nuget/packages/microsoft.aspnetcore.http/2.3.9/microsoft.aspnetcore.http.2.3.9.nupkg.sha512",
+    "/home/hacker/.nuget/packages/microsoft.aspnetcore.http.abstractions/2.3.0/microsoft.aspnetcore.http.abstractions.2.3.0.nupkg.sha512",
+    "/home/hacker/.nuget/packages/microsoft.aspnetcore.http.features/2.3.0/microsoft.aspnetcore.http.features.2.3.0.nupkg.sha512",
+    "/home/hacker/.nuget/packages/microsoft.aspnetcore.webutilities/2.3.0/microsoft.aspnetcore.webutilities.2.3.0.nupkg.sha512",
+    "/home/hacker/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.5/microsoft.extensions.dependencyinjection.abstractions.10.0.5.nupkg.sha512",
+    "/home/hacker/.nuget/packages/microsoft.extensions.logging.abstractions/10.0.5/microsoft.extensions.logging.abstractions.10.0.5.nupkg.sha512",
+    "/home/hacker/.nuget/packages/microsoft.extensions.objectpool/8.0.11/microsoft.extensions.objectpool.8.0.11.nupkg.sha512",
+    "/home/hacker/.nuget/packages/microsoft.extensions.options/8.0.2/microsoft.extensions.options.8.0.2.nupkg.sha512",
+    "/home/hacker/.nuget/packages/microsoft.extensions.primitives/8.0.0/microsoft.extensions.primitives.8.0.0.nupkg.sha512",
+    "/home/hacker/.nuget/packages/microsoft.net.http.headers/2.3.8/microsoft.net.http.headers.2.3.8.nupkg.sha512",
+    "/home/hacker/.nuget/packages/npgsql/10.0.2/npgsql.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

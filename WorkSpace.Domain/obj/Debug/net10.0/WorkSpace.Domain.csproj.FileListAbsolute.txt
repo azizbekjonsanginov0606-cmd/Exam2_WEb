@@ -1,0 +1,11 @@
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Domain/bin/Debug/net10.0/WorkSpace.Domain.deps.json
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Domain/bin/Debug/net10.0/WorkSpace.Domain.dll
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Domain/bin/Debug/net10.0/WorkSpace.Domain.pdb
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Domain/obj/Debug/net10.0/WorkSpace.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Domain/obj/Debug/net10.0/WorkSpace.Domain.AssemblyInfoInputs.cache
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Domain/obj/Debug/net10.0/WorkSpace.Domain.AssemblyInfo.cs
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Domain/obj/Debug/net10.0/WorkSpace.Domain.csproj.CoreCompileInputs.cache
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Domain/obj/Debug/net10.0/WorkSpace.Domain.dll
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Domain/obj/Debug/net10.0/refint/WorkSpace.Domain.dll
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Domain/obj/Debug/net10.0/WorkSpace.Domain.pdb
+/home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Domain/obj/Debug/net10.0/ref/WorkSpace.Domain.dll

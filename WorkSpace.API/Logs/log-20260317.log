@@ -1,0 +1,966 @@
+2026-03-17 12:36:39 [INF] Starting application
+2026-03-17 12:36:41 [FTL] Application failed to start
+System.ArgumentException: Cannot instantiate implementation type 'Microsoft.AspNetCore.Connections.IConnectionFactory' for service type 'Microsoft.AspNetCore.Connections.IConnectionFactory'.
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteFactory.Populate()
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider..ctor(ICollection`1 serviceDescriptors, ServiceProviderOptions options)
+   at Microsoft.Extensions.DependencyInjection.ServiceCollectionContainerBuilderExtensions.BuildServiceProvider(IServiceCollection services, ServiceProviderOptions options)
+   at Microsoft.Extensions.Hosting.HostApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.Build()
+   at Program.<Main>$(String[] args) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.API/Program.cs:line 37
+2026-03-17 12:39:11 [INF] Starting application
+2026-03-17 12:39:11 [FTL] Application failed to start
+System.ArgumentException: Cannot instantiate implementation type 'Microsoft.AspNetCore.Connections.IConnectionFactory' for service type 'Microsoft.AspNetCore.Connections.IConnectionFactory'.
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteFactory.Populate()
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider..ctor(ICollection`1 serviceDescriptors, ServiceProviderOptions options)
+   at Microsoft.Extensions.DependencyInjection.ServiceCollectionContainerBuilderExtensions.BuildServiceProvider(IServiceCollection services, ServiceProviderOptions options)
+   at Microsoft.Extensions.Hosting.HostApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.Build()
+   at Program.<Main>$(String[] args) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.API/Program.cs:line 37
+2026-03-17 12:39:36 [INF] Starting application
+2026-03-17 12:39:36 [FTL] Application failed to start
+System.ArgumentException: Cannot instantiate implementation type 'Microsoft.AspNetCore.Connections.IConnectionFactory' for service type 'Microsoft.AspNetCore.Connections.IConnectionFactory'.
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteFactory.Populate()
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider..ctor(ICollection`1 serviceDescriptors, ServiceProviderOptions options)
+   at Microsoft.Extensions.DependencyInjection.ServiceCollectionContainerBuilderExtensions.BuildServiceProvider(IServiceCollection services, ServiceProviderOptions options)
+   at Microsoft.Extensions.Hosting.HostApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.Build()
+   at Program.<Main>$(String[] args) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.API/Program.cs:line 37
+2026-03-17 12:42:20 [INF] Starting application
+2026-03-17 12:42:20 [FTL] Application failed to start
+System.ArgumentException: Cannot instantiate implementation type 'Microsoft.AspNetCore.Connections.IConnectionFactory' for service type 'Microsoft.AspNetCore.Connections.IConnectionFactory'.
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteFactory.Populate()
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider..ctor(ICollection`1 serviceDescriptors, ServiceProviderOptions options)
+   at Microsoft.Extensions.DependencyInjection.ServiceCollectionContainerBuilderExtensions.BuildServiceProvider(IServiceCollection services, ServiceProviderOptions options)
+   at Microsoft.Extensions.Hosting.HostApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.Build()
+   at Program.<Main>$(String[] args) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.API/Program.cs:line 39
+2026-03-17 12:43:19 [INF] Starting application
+2026-03-17 12:43:20 [INF] Now listening on: http://localhost:5042
+2026-03-17 12:43:20 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-17 12:43:20 [INF] Hosting environment: Development
+2026-03-17 12:43:20 [INF] Content root path: /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.API
+2026-03-17 12:43:35 [INF] Request starting HTTP/1.1 GET http://localhost:5042/ - null null
+2026-03-17 12:43:35 [INF] Request finished HTTP/1.1 GET http://localhost:5042/ - 404 0 null 247.4968ms
+2026-03-17 12:43:35 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5042/, Response status code: 404
+2026-03-17 12:43:35 [INF] Request starting HTTP/1.1 GET http://localhost:5042/ - null null
+2026-03-17 12:43:35 [INF] Request finished HTTP/1.1 GET http://localhost:5042/ - 404 0 null 19.8421ms
+2026-03-17 12:43:35 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5042/, Response status code: 404
+2026-03-17 12:43:57 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger - null null
+2026-03-17 12:43:57 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger - 301 0 null 23.264ms
+2026-03-17 12:43:57 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.html - null null
+2026-03-17 12:43:58 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.html - 200 null text/html;charset=utf-8 704.2003ms
+2026-03-17 12:43:58 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - null null
+2026-03-17 12:43:58 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - 200 26388 text/css 17.5754ms
+2026-03-17 12:43:58 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.css - null null
+2026-03-17 12:43:58 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - null null
+2026-03-17 12:43:58 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.css - 200 152 text/css 2.7279ms
+2026-03-17 12:43:58 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.js - null null
+2026-03-17 12:43:58 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.js - 200 null application/javascript;charset=utf-8 1.1687ms
+2026-03-17 12:43:58 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-17 12:43:58 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - 200 76581 text/javascript 80.1589ms
+2026-03-17 12:43:58 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - 200 417806 text/javascript 100.9771ms
+2026-03-17 12:44:00 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - null null
+2026-03-17 12:44:00 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 388.5751ms
+2026-03-17 12:44:00 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - null null
+2026-03-17 12:44:00 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - 200 628 image/png 3.3145ms
+2026-03-17 12:44:28 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/bookings/company/1 - null null
+2026-03-17 12:44:28 [INF] Executing endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 12:44:28 [INF] Route matched with {action = "GetCompany", controller = "Bookings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[WorkSpace.Domain.Entities.Booking]]] GetCompany(Int32) on controller WorkSpace.API.Controllers.BookingsController (WorkSpace.API).
+2026-03-17 12:44:31 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkSpace.Domain.Entities.Booking, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 12:44:31 [INF] Executed action WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API) in 2903.0211ms
+2026-03-17 12:44:31 [INF] Executed endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 12:44:31 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/bookings/company/1 - 200 null application/json; charset=utf-8 3115.4051ms
+2026-03-17 12:46:57 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/bookings/company/1 - null null
+2026-03-17 12:46:58 [INF] Executing endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 12:46:58 [INF] Route matched with {action = "GetCompany", controller = "Bookings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[WorkSpace.Domain.Entities.Booking]]] GetCompany(Int32) on controller WorkSpace.API.Controllers.BookingsController (WorkSpace.API).
+2026-03-17 12:46:58 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkSpace.Domain.Entities.Booking, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 12:46:58 [INF] Executed action WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API) in 34.1293ms
+2026-03-17 12:46:58 [INF] Executed endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 12:46:58 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/bookings/company/1 - 200 null application/json; charset=utf-8 94.5565ms
+2026-03-17 14:21:07 [INF] Application is shutting down...
+2026-03-17 14:22:00 [INF] Starting application
+2026-03-17 14:22:02 [INF] Now listening on: http://localhost:5042
+2026-03-17 14:22:02 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-17 14:22:02 [INF] Hosting environment: Development
+2026-03-17 14:22:02 [INF] Content root path: /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.API
+2026-03-17 14:22:09 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.html - null null
+2026-03-17 14:22:10 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.html - 304 null null 409.2013ms
+2026-03-17 14:22:10 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-17 14:22:10 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.css - null null
+2026-03-17 14:22:10 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - null null
+2026-03-17 14:22:10 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.css - 304 null null 66.0013ms
+2026-03-17 14:22:10 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.js - null null
+2026-03-17 14:22:10 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.js - 304 null null 6.3877ms
+2026-03-17 14:22:10 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - 304 null null 70.9186ms
+2026-03-17 14:22:10 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - 304 null null 100.4972ms
+2026-03-17 14:22:10 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - null null
+2026-03-17 14:22:10 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - 304 null null 52.7201ms
+2026-03-17 14:22:11 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - null null
+2026-03-17 14:22:11 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - null null
+2026-03-17 14:22:11 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - 304 null null 1.2144ms
+2026-03-17 14:22:11 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 662.8551ms
+2026-03-17 14:22:22 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/bookings/company/1 - null null
+2026-03-17 14:22:22 [INF] Executing endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 14:22:22 [INF] Route matched with {action = "GetCompany", controller = "Bookings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[WorkSpace.Domain.Entities.Booking]]] GetCompany(Int32) on controller WorkSpace.API.Controllers.BookingsController (WorkSpace.API).
+2026-03-17 14:22:22 [INF] SQL Query: SELECT * FROM bookings WHERE company_id = @CompanyId | Params: {"CompanyId":1}
+2026-03-17 14:22:24 [INF] SQL Completed in 1749 ms
+2026-03-17 14:22:24 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkSpace.Domain.Entities.Booking, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 14:22:24 [INF] Executed action WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API) in 2103.822ms
+2026-03-17 14:22:24 [INF] Executed endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 14:22:24 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/bookings/company/1 - 200 null application/json; charset=utf-8 2360.7991ms
+2026-03-17 14:25:10 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/companies - null null
+2026-03-17 14:25:10 [INF] Executing endpoint 'WorkSpace.API.Controllers.CompaniesController.GetAll (WorkSpace.API)'
+2026-03-17 14:25:10 [INF] Route matched with {action = "GetAll", controller = "Companies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[WorkSpace.Domain.Entities.Company]]] GetAll() on controller WorkSpace.API.Controllers.CompaniesController (WorkSpace.API).
+2026-03-17 14:25:10 [INF] SQL Query: SELECT * FROM companies | Params: null
+2026-03-17 14:25:10 [INF] SQL Completed in 50 ms
+2026-03-17 14:25:10 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkSpace.Domain.Entities.Company, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 14:25:10 [INF] Executed action WorkSpace.API.Controllers.CompaniesController.GetAll (WorkSpace.API) in 146.0675ms
+2026-03-17 14:25:10 [INF] Executed endpoint 'WorkSpace.API.Controllers.CompaniesController.GetAll (WorkSpace.API)'
+2026-03-17 14:25:10 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/companies - 200 null application/json; charset=utf-8 244.2316ms
+2026-03-17 14:25:21 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/bookings/company/2 - null null
+2026-03-17 14:25:21 [INF] Executing endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 14:25:21 [INF] Route matched with {action = "GetCompany", controller = "Bookings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[WorkSpace.Domain.Entities.Booking]]] GetCompany(Int32) on controller WorkSpace.API.Controllers.BookingsController (WorkSpace.API).
+2026-03-17 14:25:21 [INF] SQL Query: SELECT * FROM bookings WHERE company_id = @CompanyId | Params: {"CompanyId":2}
+2026-03-17 14:25:21 [INF] SQL Completed in 6 ms
+2026-03-17 14:25:21 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkSpace.Domain.Entities.Booking, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 14:25:21 [INF] Executed action WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API) in 12.0954ms
+2026-03-17 14:25:21 [INF] Executed endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 14:25:21 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/bookings/company/2 - 200 null application/json; charset=utf-8 19.6346ms
+2026-03-17 14:26:28 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/rooms - null null
+2026-03-17 14:26:28 [INF] Executing endpoint 'WorkSpace.API.Controllers.RoomsController.GetAll (WorkSpace.API)'
+2026-03-17 14:26:28 [INF] Route matched with {action = "GetAll", controller = "Rooms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[WorkSpace.Domain.Entities.Room]]] GetAll() on controller WorkSpace.API.Controllers.RoomsController (WorkSpace.API).
+2026-03-17 14:26:28 [INF] SQL Query: SELECT * FROM rooms | Params: null
+2026-03-17 14:26:28 [INF] SQL Completed in 66 ms
+2026-03-17 14:26:28 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkSpace.Domain.Entities.Room, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 14:26:28 [INF] Executed action WorkSpace.API.Controllers.RoomsController.GetAll (WorkSpace.API) in 93.7821ms
+2026-03-17 14:26:28 [INF] Executed endpoint 'WorkSpace.API.Controllers.RoomsController.GetAll (WorkSpace.API)'
+2026-03-17 14:26:28 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/rooms - 200 null application/json; charset=utf-8 125.0659ms
+2026-03-17 14:26:36 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/workspaces - null null
+2026-03-17 14:26:36 [INF] Executing endpoint 'WorkSpace.API.Controllers.WorkspacesController.GetAll (WorkSpace.API)'
+2026-03-17 14:26:36 [INF] Route matched with {action = "GetAll", controller = "Workspaces"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[WorkSpace.Domain.Entities.Workspace]]] GetAll() on controller WorkSpace.API.Controllers.WorkspacesController (WorkSpace.API).
+2026-03-17 14:26:36 [INF] SQL Query: SELECT * FROM workspaces | Params: null
+2026-03-17 14:26:36 [INF] SQL Completed in 66 ms
+2026-03-17 14:26:36 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkSpace.Domain.Entities.Workspace, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 14:26:36 [INF] Executed action WorkSpace.API.Controllers.WorkspacesController.GetAll (WorkSpace.API) in 86.4669ms
+2026-03-17 14:26:36 [INF] Executed endpoint 'WorkSpace.API.Controllers.WorkspacesController.GetAll (WorkSpace.API)'
+2026-03-17 14:26:36 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/workspaces - 200 null application/json; charset=utf-8 132.2148ms
+2026-03-17 14:26:52 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/workspaces/room/1 - null null
+2026-03-17 14:26:52 [INF] Executing endpoint 'WorkSpace.API.Controllers.WorkspacesController.GetByRoom (WorkSpace.API)'
+2026-03-17 14:26:52 [INF] Route matched with {action = "GetByRoom", controller = "Workspaces"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[WorkSpace.Domain.Entities.Workspace]]] GetByRoom(Int32) on controller WorkSpace.API.Controllers.WorkspacesController (WorkSpace.API).
+2026-03-17 14:26:52 [INF] SQL Query: SELECT * FROM workspaces WHERE room_id=@RoomId | Params: {"RoomId":1}
+2026-03-17 14:26:52 [INF] SQL Completed in 13 ms
+2026-03-17 14:26:52 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkSpace.Domain.Entities.Workspace, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 14:26:52 [INF] Executed action WorkSpace.API.Controllers.WorkspacesController.GetByRoom (WorkSpace.API) in 35.4323ms
+2026-03-17 14:26:52 [INF] Executed endpoint 'WorkSpace.API.Controllers.WorkspacesController.GetByRoom (WorkSpace.API)'
+2026-03-17 14:26:52 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/workspaces/room/1 - 200 null application/json; charset=utf-8 120.0858ms
+2026-03-17 14:27:20 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/bookings/company/1 - null null
+2026-03-17 14:27:20 [INF] Executing endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 14:27:20 [INF] Route matched with {action = "GetCompany", controller = "Bookings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[WorkSpace.Domain.Entities.Booking]]] GetCompany(Int32) on controller WorkSpace.API.Controllers.BookingsController (WorkSpace.API).
+2026-03-17 14:27:20 [INF] SQL Query: SELECT * FROM bookings WHERE company_id = @CompanyId | Params: {"CompanyId":1}
+2026-03-17 14:27:20 [INF] SQL Completed in 9 ms
+2026-03-17 14:27:20 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkSpace.Domain.Entities.Booking, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 14:27:20 [INF] Executed action WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API) in 33.8485ms
+2026-03-17 14:27:20 [INF] Executed endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 14:27:20 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/bookings/company/1 - 200 null application/json; charset=utf-8 51.7791ms
+2026-03-17 14:30:51 [INF] Application is shutting down...
+2026-03-17 14:31:27 [INF] Starting application
+2026-03-17 14:31:29 [INF] Now listening on: http://localhost:5042
+2026-03-17 14:31:29 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-17 14:31:29 [INF] Hosting environment: Development
+2026-03-17 14:31:29 [INF] Content root path: /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.API
+2026-03-17 14:31:34 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.html - null null
+2026-03-17 14:31:34 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.html - 304 null null 430.8874ms
+2026-03-17 14:31:34 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - null null
+2026-03-17 14:31:34 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.css - null null
+2026-03-17 14:31:34 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - 304 null null 52.7903ms
+2026-03-17 14:31:34 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-17 14:31:34 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.css - 304 null null 23.5836ms
+2026-03-17 14:31:34 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - null null
+2026-03-17 14:31:34 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.js - null null
+2026-03-17 14:31:34 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.js - 304 null null 15.1289ms
+2026-03-17 14:31:34 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - 304 null null 39.5732ms
+2026-03-17 14:31:34 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - 304 null null 78.4984ms
+2026-03-17 14:31:35 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - null null
+2026-03-17 14:31:35 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - null null
+2026-03-17 14:31:35 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - 304 null null 0.9036ms
+2026-03-17 14:31:36 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 731.5793ms
+2026-03-17 14:31:45 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/bookings/company/1 - null null
+2026-03-17 14:31:45 [INF] Executing endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 14:31:45 [INF] Route matched with {action = "GetCompany", controller = "Bookings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[WorkSpace.Domain.Entities.Booking]]] GetCompany(Int32) on controller WorkSpace.API.Controllers.BookingsController (WorkSpace.API).
+2026-03-17 14:31:46 [INF] SQL Query: 
+            SELECT
+                id,
+                company_id AS CompanyId,
+                workspace_id AS WorkspaceId,
+                booking_date AS BookingDate,
+                start_time AS StartTime,
+                end_time AS EndTime,
+                total_price AS TotalPrice,
+                status,
+                created_at AS CreatedAt
+            FROM bookings
+            WHERE company_id = @CompanyId | Params: {"CompanyId":1}
+2026-03-17 14:31:47 [ERR] SQL ERROR: 
+            SELECT
+                id,
+                company_id AS CompanyId,
+                workspace_id AS WorkspaceId,
+                booking_date AS BookingDate,
+                start_time AS StartTime,
+                end_time AS EndTime,
+                total_price AS TotalPrice,
+                status,
+                created_at AS CreatedAt
+            FROM bookings
+            WHERE company_id = @CompanyId
+System.Data.DataException: Error parsing column 3 (bookingdate=01.03.2026 - DateOnly)
+ ---> System.InvalidCastException: Object must implement IConvertible.
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at Deserialize9f3d9862-7d86-40f9-a4ed-df8bb3547833(DbDataReader)
+   --- End of inner exception stack trace ---
+   at Dapper.SqlMapper.ThrowDataException(Exception ex, Int32 index, IDataReader reader, Object value) in /_/Dapper/SqlMapper.cs:line 3966
+   at Deserialize9f3d9862-7d86-40f9-a4ed-df8bb3547833(DbDataReader)
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 454
+   at DapperLoggingExtensions.QueryWithLogAsync[T](IDbConnection db, String sql, Object param, ILogger logger) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/Extensions/DapperLoggingExtensions.cs:line 20
+2026-03-17 14:31:48 [INF] Executed action WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API) in 2324.9242ms
+2026-03-17 14:31:48 [INF] Executed endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 14:31:48 [ERR] An unhandled exception has occurred while executing the request.
+System.Data.DataException: Error parsing column 3 (bookingdate=01.03.2026 - DateOnly)
+ ---> System.InvalidCastException: Object must implement IConvertible.
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at Deserialize9f3d9862-7d86-40f9-a4ed-df8bb3547833(DbDataReader)
+   --- End of inner exception stack trace ---
+   at Dapper.SqlMapper.ThrowDataException(Exception ex, Int32 index, IDataReader reader, Object value) in /_/Dapper/SqlMapper.cs:line 3966
+   at Deserialize9f3d9862-7d86-40f9-a4ed-df8bb3547833(DbDataReader)
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 454
+   at DapperLoggingExtensions.QueryWithLogAsync[T](IDbConnection db, String sql, Object param, ILogger logger) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/Extensions/DapperLoggingExtensions.cs:line 20
+   at WorkSpace.Infrastructure.Services.BookingService.GetCompanyBookingsAsync(Int32 companyId) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/Services/BookingService.cs:line 37
+   at WorkSpace.API.Controllers.BookingsController.GetCompany(Int32 companyId) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.API/Controllers/BookingsController.cs:line 21
+   at lambda_method5(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-03-17 14:31:48 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/bookings/company/1 - 500 null text/plain; charset=utf-8 2742.8662ms
+2026-03-17 14:32:42 [INF] Application is shutting down...
+2026-03-17 14:33:07 [INF] Starting application
+2026-03-17 14:33:08 [INF] Now listening on: http://localhost:5042
+2026-03-17 14:33:08 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-17 14:33:08 [INF] Hosting environment: Development
+2026-03-17 14:33:08 [INF] Content root path: /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.API
+2026-03-17 14:33:15 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.html - null null
+2026-03-17 14:33:15 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.html - 304 null null 364.8865ms
+2026-03-17 14:33:15 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - null null
+2026-03-17 14:33:15 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.css - null null
+2026-03-17 14:33:15 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - null null
+2026-03-17 14:33:15 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.css - 304 null null 35.3064ms
+2026-03-17 14:33:15 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - 304 null null 45.4145ms
+2026-03-17 14:33:15 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-17 14:33:15 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.js - null null
+2026-03-17 14:33:15 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.js - 304 null null 6.425ms
+2026-03-17 14:33:15 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - 304 null null 17.89ms
+2026-03-17 14:33:15 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - 304 null null 92.8404ms
+2026-03-17 14:33:16 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - null null
+2026-03-17 14:33:16 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - null null
+2026-03-17 14:33:16 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - 304 null null 0.8844ms
+2026-03-17 14:33:16 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 467.8626ms
+2026-03-17 14:33:23 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/bookings/company/1 - null null
+2026-03-17 14:33:23 [INF] Executing endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 14:33:24 [INF] Route matched with {action = "GetCompany", controller = "Bookings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[WorkSpace.Domain.Entities.Booking]]] GetCompany(Int32) on controller WorkSpace.API.Controllers.BookingsController (WorkSpace.API).
+2026-03-17 14:33:24 [INF] SQL Query: 
+            SELECT
+                id,
+                company_id AS CompanyId,
+                workspace_id AS WorkspaceId,
+                booking_date AS BookingDate,
+                start_time AS StartTime,
+                end_time AS EndTime,
+                total_price AS TotalPrice,
+                status,
+                created_at AS CreatedAt
+            FROM bookings
+            WHERE company_id = @CompanyId | Params: {"CompanyId":1}
+2026-03-17 14:33:25 [ERR] SQL ERROR: 
+            SELECT
+                id,
+                company_id AS CompanyId,
+                workspace_id AS WorkspaceId,
+                booking_date AS BookingDate,
+                start_time AS StartTime,
+                end_time AS EndTime,
+                total_price AS TotalPrice,
+                status,
+                created_at AS CreatedAt
+            FROM bookings
+            WHERE company_id = @CompanyId
+System.Data.DataException: Error parsing column 3 (bookingdate=01.03.2026 - DateOnly)
+ ---> System.InvalidCastException: Object must implement IConvertible.
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at Deserialize94699416-4ac7-4728-9997-1f7fb3bc9a8d(DbDataReader)
+   --- End of inner exception stack trace ---
+   at Dapper.SqlMapper.ThrowDataException(Exception ex, Int32 index, IDataReader reader, Object value) in /_/Dapper/SqlMapper.cs:line 3966
+   at Deserialize94699416-4ac7-4728-9997-1f7fb3bc9a8d(DbDataReader)
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 454
+   at DapperLoggingExtensions.QueryWithLogAsync[T](IDbConnection db, String sql, Object param, ILogger logger) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/Extensions/DapperLoggingExtensions.cs:line 20
+2026-03-17 14:33:25 [INF] Executed action WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API) in 1664.6166ms
+2026-03-17 14:33:25 [INF] Executed endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 14:33:25 [ERR] An unhandled exception has occurred while executing the request.
+System.Data.DataException: Error parsing column 3 (bookingdate=01.03.2026 - DateOnly)
+ ---> System.InvalidCastException: Object must implement IConvertible.
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at Deserialize94699416-4ac7-4728-9997-1f7fb3bc9a8d(DbDataReader)
+   --- End of inner exception stack trace ---
+   at Dapper.SqlMapper.ThrowDataException(Exception ex, Int32 index, IDataReader reader, Object value) in /_/Dapper/SqlMapper.cs:line 3966
+   at Deserialize94699416-4ac7-4728-9997-1f7fb3bc9a8d(DbDataReader)
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 454
+   at DapperLoggingExtensions.QueryWithLogAsync[T](IDbConnection db, String sql, Object param, ILogger logger) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/Extensions/DapperLoggingExtensions.cs:line 20
+   at WorkSpace.Infrastructure.Services.BookingService.GetCompanyBookingsAsync(Int32 companyId) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/Services/BookingService.cs:line 37
+   at WorkSpace.API.Controllers.BookingsController.GetCompany(Int32 companyId) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.API/Controllers/BookingsController.cs:line 21
+   at lambda_method5(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-03-17 14:33:25 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/bookings/company/1 - 500 null text/plain; charset=utf-8 1934.3826ms
+2026-03-17 14:33:53 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - null null
+2026-03-17 14:33:53 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - 304 null null 0.6406ms
+2026-03-17 14:33:53 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.css - null null
+2026-03-17 14:33:53 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.css - 304 null null 0.5713ms
+2026-03-17 14:33:54 [INF] Request starting HTTP/1.1 GET http://localhost:5042/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-03-17 14:33:54 [INF] Request finished HTTP/1.1 GET http://localhost:5042/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 0.6928ms
+2026-03-17 14:33:54 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5042/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-03-17 14:36:08 [INF] Application is shutting down...
+2026-03-17 14:36:27 [INF] Starting application
+2026-03-17 14:36:28 [INF] Now listening on: http://localhost:5042
+2026-03-17 14:36:28 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-17 14:36:28 [INF] Hosting environment: Development
+2026-03-17 14:36:28 [INF] Content root path: /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.API
+2026-03-17 14:36:32 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.html - null null
+2026-03-17 14:36:33 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.html - 304 null null 854.6325ms
+2026-03-17 14:36:33 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - null null
+2026-03-17 14:36:33 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.css - null null
+2026-03-17 14:36:33 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - null null
+2026-03-17 14:36:34 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - 304 null null 278.4985ms
+2026-03-17 14:36:34 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.css - 304 null null 265.403ms
+2026-03-17 14:36:34 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-17 14:36:34 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.js - null null
+2026-03-17 14:36:34 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.js - 304 null null 26.7417ms
+2026-03-17 14:36:34 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - 304 null null 30.6376ms
+2026-03-17 14:36:34 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - 304 null null 330.5087ms
+2026-03-17 14:36:34 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - null null
+2026-03-17 14:36:34 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - null null
+2026-03-17 14:36:34 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - 304 null null 1.1428ms
+2026-03-17 14:36:36 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 1269.7596ms
+2026-03-17 14:36:48 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/bookings/company/1 - null null
+2026-03-17 14:36:49 [INF] Executing endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 14:36:49 [INF] Route matched with {action = "GetCompany", controller = "Bookings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[WorkSpace.Domain.Entities.Booking]]] GetCompany(Int32) on controller WorkSpace.API.Controllers.BookingsController (WorkSpace.API).
+2026-03-17 14:36:49 [INF] SQL Query: 
+            SELECT
+                id,
+                company_id AS CompanyId,
+                workspace_id AS WorkspaceId,
+                booking_date AS BookingDate,
+                start_time AS StartTime,
+                end_time AS EndTime,
+                total_price AS TotalPrice,
+                status,
+                created_at AS CreatedAt
+            FROM bookings
+            WHERE company_id = @CompanyId | Params: {"CompanyId":1}
+2026-03-17 14:36:50 [ERR] SQL ERROR: 
+            SELECT
+                id,
+                company_id AS CompanyId,
+                workspace_id AS WorkspaceId,
+                booking_date AS BookingDate,
+                start_time AS StartTime,
+                end_time AS EndTime,
+                total_price AS TotalPrice,
+                status,
+                created_at AS CreatedAt
+            FROM bookings
+            WHERE company_id = @CompanyId
+System.Data.DataException: Error parsing column 4 (starttime=10:00 - TimeOnly)
+ ---> System.InvalidCastException: Unable to cast object of type 'System.TimeOnly' to type 'System.TimeSpan'.
+   at Deserialize113454d0-536f-49e5-97b3-8b7594b254bf(DbDataReader)
+   --- End of inner exception stack trace ---
+   at Dapper.SqlMapper.ThrowDataException(Exception ex, Int32 index, IDataReader reader, Object value) in /_/Dapper/SqlMapper.cs:line 3966
+   at Deserialize113454d0-536f-49e5-97b3-8b7594b254bf(DbDataReader)
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 454
+   at DapperLoggingExtensions.QueryWithLogAsync[T](IDbConnection db, String sql, Object param, ILogger logger) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/Extensions/DapperLoggingExtensions.cs:line 20
+2026-03-17 14:36:50 [INF] Executed action WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API) in 1796.088ms
+2026-03-17 14:36:50 [INF] Executed endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 14:36:50 [ERR] An unhandled exception has occurred while executing the request.
+System.Data.DataException: Error parsing column 4 (starttime=10:00 - TimeOnly)
+ ---> System.InvalidCastException: Unable to cast object of type 'System.TimeOnly' to type 'System.TimeSpan'.
+   at Deserialize113454d0-536f-49e5-97b3-8b7594b254bf(DbDataReader)
+   --- End of inner exception stack trace ---
+   at Dapper.SqlMapper.ThrowDataException(Exception ex, Int32 index, IDataReader reader, Object value) in /_/Dapper/SqlMapper.cs:line 3966
+   at Deserialize113454d0-536f-49e5-97b3-8b7594b254bf(DbDataReader)
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 454
+   at DapperLoggingExtensions.QueryWithLogAsync[T](IDbConnection db, String sql, Object param, ILogger logger) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/Extensions/DapperLoggingExtensions.cs:line 20
+   at WorkSpace.Infrastructure.Services.BookingService.GetCompanyBookingsAsync(Int32 companyId) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/Services/BookingService.cs:line 37
+   at WorkSpace.API.Controllers.BookingsController.GetCompany(Int32 companyId) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.API/Controllers/BookingsController.cs:line 21
+   at lambda_method5(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-03-17 14:36:50 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/bookings/company/1 - 500 null text/plain; charset=utf-8 2016.6362ms
+2026-03-17 14:37:17 [INF] Application is shutting down...
+2026-03-17 14:37:32 [INF] Starting application
+2026-03-17 14:37:33 [INF] Now listening on: http://localhost:5042
+2026-03-17 14:37:33 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-17 14:37:33 [INF] Hosting environment: Development
+2026-03-17 14:37:33 [INF] Content root path: /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.API
+2026-03-17 14:37:38 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.html - null null
+2026-03-17 14:37:39 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.html - 304 null null 422.8886ms
+2026-03-17 14:37:39 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.css - null null
+2026-03-17 14:37:39 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - null null
+2026-03-17 14:37:39 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - null null
+2026-03-17 14:37:39 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.css - 304 null null 41.0955ms
+2026-03-17 14:37:39 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - 304 null null 39.3144ms
+2026-03-17 14:37:39 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.js - null null
+2026-03-17 14:37:39 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-17 14:37:39 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.js - 304 null null 61.7363ms
+2026-03-17 14:37:39 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - 304 null null 80.162ms
+2026-03-17 14:37:39 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - 304 null null 133.8945ms
+2026-03-17 14:37:39 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - null null
+2026-03-17 14:37:40 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - null null
+2026-03-17 14:37:40 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - 304 null null 8.5963ms
+2026-03-17 14:37:40 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 491.5312ms
+2026-03-17 14:37:51 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/bookings/company/1 - null null
+2026-03-17 14:37:51 [INF] Executing endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 14:37:51 [INF] Route matched with {action = "GetCompany", controller = "Bookings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[WorkSpace.Domain.Entities.Booking]]] GetCompany(Int32) on controller WorkSpace.API.Controllers.BookingsController (WorkSpace.API).
+2026-03-17 14:37:51 [INF] SQL Query: 
+            SELECT
+                id,
+                company_id AS CompanyId,
+                workspace_id AS WorkspaceId,
+                booking_date AS BookingDate,
+                start_time AS StartTime,
+                end_time AS EndTime,
+                total_price AS TotalPrice,
+                status,
+                created_at AS CreatedAt
+            FROM bookings
+            WHERE company_id = @CompanyId | Params: {"CompanyId":1}
+2026-03-17 14:37:53 [ERR] SQL ERROR: 
+            SELECT
+                id,
+                company_id AS CompanyId,
+                workspace_id AS WorkspaceId,
+                booking_date AS BookingDate,
+                start_time AS StartTime,
+                end_time AS EndTime,
+                total_price AS TotalPrice,
+                status,
+                created_at AS CreatedAt
+            FROM bookings
+            WHERE company_id = @CompanyId
+System.Data.DataException: Error parsing column 4 (starttime=10:00 - TimeOnly)
+ ---> System.InvalidCastException: Unable to cast object of type 'System.TimeOnly' to type 'System.DateOnly'.
+   at Deserialize2ada666c-c27f-4e2a-bb48-7decb071bf3c(DbDataReader)
+   --- End of inner exception stack trace ---
+   at Dapper.SqlMapper.ThrowDataException(Exception ex, Int32 index, IDataReader reader, Object value) in /_/Dapper/SqlMapper.cs:line 3966
+   at Deserialize2ada666c-c27f-4e2a-bb48-7decb071bf3c(DbDataReader)
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 454
+   at DapperLoggingExtensions.QueryWithLogAsync[T](IDbConnection db, String sql, Object param, ILogger logger) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/Extensions/DapperLoggingExtensions.cs:line 20
+2026-03-17 14:37:53 [INF] Executed action WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API) in 1740.6933ms
+2026-03-17 14:37:53 [INF] Executed endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 14:37:53 [ERR] An unhandled exception has occurred while executing the request.
+System.Data.DataException: Error parsing column 4 (starttime=10:00 - TimeOnly)
+ ---> System.InvalidCastException: Unable to cast object of type 'System.TimeOnly' to type 'System.DateOnly'.
+   at Deserialize2ada666c-c27f-4e2a-bb48-7decb071bf3c(DbDataReader)
+   --- End of inner exception stack trace ---
+   at Dapper.SqlMapper.ThrowDataException(Exception ex, Int32 index, IDataReader reader, Object value) in /_/Dapper/SqlMapper.cs:line 3966
+   at Deserialize2ada666c-c27f-4e2a-bb48-7decb071bf3c(DbDataReader)
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 454
+   at DapperLoggingExtensions.QueryWithLogAsync[T](IDbConnection db, String sql, Object param, ILogger logger) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/Extensions/DapperLoggingExtensions.cs:line 20
+   at WorkSpace.Infrastructure.Services.BookingService.GetCompanyBookingsAsync(Int32 companyId) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/Services/BookingService.cs:line 37
+   at WorkSpace.API.Controllers.BookingsController.GetCompany(Int32 companyId) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.API/Controllers/BookingsController.cs:line 21
+   at lambda_method5(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-03-17 14:37:53 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/bookings/company/1 - 500 null text/plain; charset=utf-8 2025.1851ms
+2026-03-17 14:38:49 [INF] Application is shutting down...
+2026-03-17 14:39:04 [INF] Starting application
+2026-03-17 14:39:05 [INF] Now listening on: http://localhost:5042
+2026-03-17 14:39:05 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-17 14:39:05 [INF] Hosting environment: Development
+2026-03-17 14:39:05 [INF] Content root path: /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.API
+2026-03-17 14:39:15 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.html - null null
+2026-03-17 14:39:15 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.html - 304 null null 403.3141ms
+2026-03-17 14:39:15 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - null null
+2026-03-17 14:39:15 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.css - null null
+2026-03-17 14:39:15 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - null null
+2026-03-17 14:39:15 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - 304 null null 69.3052ms
+2026-03-17 14:39:15 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.css - 304 null null 67.5445ms
+2026-03-17 14:39:15 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.js - null null
+2026-03-17 14:39:15 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.js - 304 null null 6.1389ms
+2026-03-17 14:39:15 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-17 14:39:15 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - 304 null null 21.9992ms
+2026-03-17 14:39:15 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - 304 null null 126.0217ms
+2026-03-17 14:39:16 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - null null
+2026-03-17 14:39:16 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - null null
+2026-03-17 14:39:16 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - 304 null null 8.8977ms
+2026-03-17 14:39:16 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 593.5803ms
+2026-03-17 14:39:23 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/bookings/company/1 - null null
+2026-03-17 14:39:23 [INF] Executing endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 14:39:23 [INF] Route matched with {action = "GetCompany", controller = "Bookings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[WorkSpace.Domain.Entities.Booking]]] GetCompany(Int32) on controller WorkSpace.API.Controllers.BookingsController (WorkSpace.API).
+2026-03-17 14:39:24 [INF] SQL Query: 
+            SELECT
+                id,
+                company_id AS CompanyId,
+                workspace_id AS WorkspaceId,
+                booking_date AS BookingDate,
+                start_time AS StartTime,
+                end_time AS EndTime,
+                total_price AS TotalPrice,
+                status,
+                created_at AS CreatedAt
+            FROM bookings
+            WHERE company_id = @CompanyId | Params: {"CompanyId":1}
+2026-03-17 14:39:25 [INF] SQL Completed in 1125 ms
+2026-03-17 14:39:25 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkSpace.Domain.Entities.Booking, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 14:39:25 [INF] Executed action WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API) in 1485.3406ms
+2026-03-17 14:39:25 [INF] Executed endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 14:39:25 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/bookings/company/1 - 200 null application/json; charset=utf-8 1693.0705ms
+2026-03-17 14:55:10 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.html - null null
+2026-03-17 14:55:10 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.html - 304 null null 4.4967ms
+2026-03-17 14:55:10 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - null null
+2026-03-17 14:55:10 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - 304 null null 5.4235ms
+2026-03-17 14:55:10 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.js - null null
+2026-03-17 14:55:10 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.js - 304 null null 1.6187ms
+2026-03-17 14:55:10 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.css - null null
+2026-03-17 14:55:10 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - null null
+2026-03-17 14:55:10 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - 304 null null 8.1865ms
+2026-03-17 14:55:10 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.css - 304 null null 5.9875ms
+2026-03-17 14:55:10 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-17 14:55:10 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - 304 null null 10.8083ms
+2026-03-17 14:55:11 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - null null
+2026-03-17 14:55:11 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 33.0091ms
+2026-03-17 14:55:11 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - null null
+2026-03-17 14:55:11 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - 304 null null 0.5659ms
+2026-03-17 14:55:20 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/companies - null null
+2026-03-17 14:55:20 [INF] Executing endpoint 'WorkSpace.API.Controllers.CompaniesController.GetAll (WorkSpace.API)'
+2026-03-17 14:55:20 [INF] Route matched with {action = "GetAll", controller = "Companies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[WorkSpace.Domain.Entities.Company]]] GetAll() on controller WorkSpace.API.Controllers.CompaniesController (WorkSpace.API).
+2026-03-17 14:55:20 [INF] SQL Query: SELECT * FROM companies | Params: null
+2026-03-17 14:55:21 [INF] SQL Completed in 417 ms
+2026-03-17 14:55:21 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkSpace.Domain.Entities.Company, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 14:55:21 [INF] Executed action WorkSpace.API.Controllers.CompaniesController.GetAll (WorkSpace.API) in 442.3482ms
+2026-03-17 14:55:21 [INF] Executed endpoint 'WorkSpace.API.Controllers.CompaniesController.GetAll (WorkSpace.API)'
+2026-03-17 14:55:21 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/companies - 200 null application/json; charset=utf-8 496.9642ms
+2026-03-17 14:57:00 [INF] Request starting HTTP/1.1 POST http://localhost:5042/api/companies - application/json 131
+2026-03-17 14:57:00 [INF] Executing endpoint 'WorkSpace.API.Controllers.CompaniesController.Create (WorkSpace.API)'
+2026-03-17 14:57:00 [INF] Route matched with {action = "Create", controller = "Companies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] Create(WorkSpace.Domain.Entities.Company) on controller WorkSpace.API.Controllers.CompaniesController (WorkSpace.API).
+2026-03-17 14:57:00 [INF] SQL Scalar: 
+                INSERT INTO companies(name, phone, email, created_at)
+                VALUES(@Name, @Phone, @Email, NOW())
+                RETURNING id;
+             | Params: {"Id":0,"Name":"Azizbek_06","Phone":"+992123456789","Email":"azizbek06@gmail.com","CreatedAt":"2026-03-17T09:55:28.2460000Z","$type":"Company"}
+2026-03-17 14:57:00 [INF] SQL Completed in 150 ms
+2026-03-17 14:57:00 [INF] Created company with id 5
+2026-03-17 14:57:00 [INF] Executing OkObjectResult, writing value of type 'System.Int32'.
+2026-03-17 14:57:00 [INF] Executed action WorkSpace.API.Controllers.CompaniesController.Create (WorkSpace.API) in 241.1523ms
+2026-03-17 14:57:00 [INF] Executed endpoint 'WorkSpace.API.Controllers.CompaniesController.Create (WorkSpace.API)'
+2026-03-17 14:57:00 [INF] Request finished HTTP/1.1 POST http://localhost:5042/api/companies - 200 null application/json; charset=utf-8 288.3681ms
+2026-03-17 15:02:46 [INF] Application is shutting down...
+2026-03-17 15:03:32 [INF] Starting application
+2026-03-17 15:03:34 [INF] Now listening on: http://localhost:5042
+2026-03-17 15:03:34 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-17 15:03:34 [INF] Hosting environment: Development
+2026-03-17 15:03:34 [INF] Content root path: /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.API
+2026-03-17 15:03:39 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.html - null null
+2026-03-17 15:03:40 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.html - 304 null null 1353.0189ms
+2026-03-17 15:03:40 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - null null
+2026-03-17 15:03:40 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.css - null null
+2026-03-17 15:03:40 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - null null
+2026-03-17 15:03:40 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - 304 null null 56.8159ms
+2026-03-17 15:03:40 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-17 15:03:40 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.css - 304 null null 47.3884ms
+2026-03-17 15:03:40 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.js - null null
+2026-03-17 15:03:40 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.js - 304 null null 3.9352ms
+2026-03-17 15:03:40 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - 304 null null 16.4633ms
+2026-03-17 15:03:40 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - 304 null null 133.5382ms
+2026-03-17 15:03:42 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - null null
+2026-03-17 15:03:42 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - null null
+2026-03-17 15:03:42 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - 304 null null 1.2249ms
+2026-03-17 15:03:44 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 1430.2255ms
+2026-03-17 15:03:50 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/companies - null null
+2026-03-17 15:03:50 [INF] Executing endpoint 'WorkSpace.API.Controllers.CompaniesController.GetAll (WorkSpace.API)'
+2026-03-17 15:03:51 [INF] Route matched with {action = "GetAll", controller = "Companies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[WorkSpace.Domain.Entities.Company]]] GetAll() on controller WorkSpace.API.Controllers.CompaniesController (WorkSpace.API).
+2026-03-17 15:03:51 [INF] SQL Query: SELECT * FROM companies | Params: null
+2026-03-17 15:03:52 [INF] SQL Completed in 1309 ms
+2026-03-17 15:03:52 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkSpace.Domain.Entities.Company, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 15:03:52 [INF] Executed action WorkSpace.API.Controllers.CompaniesController.GetAll (WorkSpace.API) in 1747.5397ms
+2026-03-17 15:03:52 [INF] Executed endpoint 'WorkSpace.API.Controllers.CompaniesController.GetAll (WorkSpace.API)'
+2026-03-17 15:03:52 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/companies - 200 null application/json; charset=utf-8 1913.0879ms
+2026-03-17 15:04:27 [INF] Request starting HTTP/1.1 POST http://localhost:5042/api/companies - application/json 142
+2026-03-17 15:04:27 [INF] Executing endpoint 'WorkSpace.API.Controllers.CompaniesController.Create (WorkSpace.API)'
+2026-03-17 15:04:27 [INF] Route matched with {action = "Create", controller = "Companies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Int32]] Create(WorkSpace.Domain.Entities.Company) on controller WorkSpace.API.Controllers.CompaniesController (WorkSpace.API).
+2026-03-17 15:04:27 [INF] SQL Scalar: 
+                INSERT INTO companies(name, phone, email, created_at)
+                VALUES(@Name, @Phone, @Email, NOW())
+                RETURNING id;
+             | Params: {"Id":0,"Name":"Azizbek_0606","Phone":"+992123456789","Email":"azizbek0606@gmail.com","CreatedAt":"0001-01-01T00:00:00.0000000","$type":"Company"}
+2026-03-17 15:04:28 [INF] SQL Completed in 231 ms
+2026-03-17 15:04:28 [INF] Created company with id 6
+2026-03-17 15:04:28 [INF] Executing CreatedAtActionResult, writing value of type 'System.Int32'.
+2026-03-17 15:04:28 [INF] Executed action WorkSpace.API.Controllers.CompaniesController.Create (WorkSpace.API) in 483.6175ms
+2026-03-17 15:04:28 [INF] Executed endpoint 'WorkSpace.API.Controllers.CompaniesController.Create (WorkSpace.API)'
+2026-03-17 15:04:28 [INF] Request finished HTTP/1.1 POST http://localhost:5042/api/companies - 201 null application/json; charset=utf-8 553.0529ms
+2026-03-17 16:49:52 [INF] Starting application
+2026-03-17 16:49:54 [INF] Now listening on: http://localhost:5042
+2026-03-17 16:49:54 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-17 16:49:54 [INF] Hosting environment: Development
+2026-03-17 16:49:54 [INF] Content root path: /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.API
+2026-03-17 16:50:33 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.html - null null
+2026-03-17 16:50:34 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.html - 304 null null 528.8151ms
+2026-03-17 16:50:34 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - null null
+2026-03-17 16:50:34 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.css - null null
+2026-03-17 16:50:34 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.js - null null
+2026-03-17 16:50:34 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.js - 304 null null 26.5676ms
+2026-03-17 16:50:34 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-17 16:50:34 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - 304 null null 39.9971ms
+2026-03-17 16:50:34 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - 304 null null 102.9318ms
+2026-03-17 16:50:34 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.css - 304 null null 102.2463ms
+2026-03-17 16:50:34 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - null null
+2026-03-17 16:50:34 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - 304 null null 89.9407ms
+2026-03-17 16:50:35 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - null null
+2026-03-17 16:50:35 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - null null
+2026-03-17 16:50:35 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - 304 null null 1.177ms
+2026-03-17 16:50:35 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 515.8132ms
+2026-03-17 16:50:49 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/bookings/company/1 - null null
+2026-03-17 16:50:49 [INF] Executing endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 16:50:49 [INF] Route matched with {action = "GetCompany", controller = "Bookings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetCompany(Int32) on controller WorkSpace.API.Controllers.BookingsController (WorkSpace.API).
+2026-03-17 16:50:49 [INF] SQL Query: 
+            SELECT
+                id,
+                company_id AS CompanyId,
+                workspace_id AS WorkspaceId,
+                booking_date AS BookingDate,
+                start_time AS StartTime,
+                end_time AS EndTime,
+                total_price AS TotalPrice,
+                status,
+                created_at AS CreatedAt
+            FROM bookings
+            WHERE company_id = @CompanyId | Params: {"CompanyId":1}
+2026-03-17 16:50:52 [INF] SQL Completed in 3081 ms
+2026-03-17 16:50:52 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkSpace.Domain.Entities.Booking, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 16:50:53 [INF] Executed action WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API) in 3817.7389ms
+2026-03-17 16:50:53 [INF] Executed endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 16:50:53 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/bookings/company/1 - 200 null application/json; charset=utf-8 3990.4364ms
+2026-03-17 16:52:02 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/rooms/company/4 - null null
+2026-03-17 16:52:02 [INF] Executing endpoint 'WorkSpace.API.Controllers.RoomsController.GetByCompany (WorkSpace.API)'
+2026-03-17 16:52:02 [INF] Route matched with {action = "GetByCompany", controller = "Rooms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetByCompany(Int32) on controller WorkSpace.API.Controllers.RoomsController (WorkSpace.API).
+2026-03-17 16:52:02 [INF] SQL Query: SELECT * FROM rooms WHERE id=@Id | Params: {"Id":4}
+2026-03-17 16:52:02 [INF] SQL Completed in 96 ms
+2026-03-17 16:52:02 [INF] Executing OkObjectResult, writing value of type 'null'.
+2026-03-17 16:52:02 [INF] Executed action WorkSpace.API.Controllers.RoomsController.GetByCompany (WorkSpace.API) in 115.0436ms
+2026-03-17 16:52:02 [INF] Executed endpoint 'WorkSpace.API.Controllers.RoomsController.GetByCompany (WorkSpace.API)'
+2026-03-17 16:52:02 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/rooms/company/4 - 204 null null 189.6397ms
+2026-03-17 16:53:38 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/rooms/company/3 - null null
+2026-03-17 16:53:38 [INF] Executing endpoint 'WorkSpace.API.Controllers.RoomsController.GetByCompany (WorkSpace.API)'
+2026-03-17 16:53:38 [INF] Route matched with {action = "GetByCompany", controller = "Rooms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetByCompany(Int32) on controller WorkSpace.API.Controllers.RoomsController (WorkSpace.API).
+2026-03-17 16:53:38 [INF] SQL Query: SELECT * FROM rooms WHERE id=@Id | Params: {"Id":3}
+2026-03-17 16:53:38 [INF] SQL Completed in 36 ms
+2026-03-17 16:53:38 [INF] Executing OkObjectResult, writing value of type 'WorkSpace.Domain.Entities.Room'.
+2026-03-17 16:53:38 [INF] Executed action WorkSpace.API.Controllers.RoomsController.GetByCompany (WorkSpace.API) in 108.4618ms
+2026-03-17 16:53:38 [INF] Executed endpoint 'WorkSpace.API.Controllers.RoomsController.GetByCompany (WorkSpace.API)'
+2026-03-17 16:53:38 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/rooms/company/3 - 200 null application/json; charset=utf-8 120.2661ms
+2026-03-17 16:54:31 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/workspaces/room/3 - null null
+2026-03-17 16:54:31 [INF] Executing endpoint 'WorkSpace.API.Controllers.WorkspacesController.GetByRoom (WorkSpace.API)'
+2026-03-17 16:54:31 [INF] Route matched with {action = "GetByRoom", controller = "Workspaces"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetByRoom(Int32) on controller WorkSpace.API.Controllers.WorkspacesController (WorkSpace.API).
+2026-03-17 16:54:31 [INF] SQL Query: SELECT * FROM workspaces WHERE room_id=@RoomId | Params: {"RoomId":3}
+2026-03-17 16:54:31 [INF] SQL Completed in 45 ms
+2026-03-17 16:54:31 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkSpace.Domain.Entities.Workspace, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 16:54:31 [INF] Executed action WorkSpace.API.Controllers.WorkspacesController.GetByRoom (WorkSpace.API) in 71.7333ms
+2026-03-17 16:54:31 [INF] Executed endpoint 'WorkSpace.API.Controllers.WorkspacesController.GetByRoom (WorkSpace.API)'
+2026-03-17 16:54:31 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/workspaces/room/3 - 200 null application/json; charset=utf-8 117.895ms
+2026-03-17 16:54:38 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/workspaces/room/2 - null null
+2026-03-17 16:54:38 [INF] Executing endpoint 'WorkSpace.API.Controllers.WorkspacesController.GetByRoom (WorkSpace.API)'
+2026-03-17 16:54:38 [INF] Route matched with {action = "GetByRoom", controller = "Workspaces"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetByRoom(Int32) on controller WorkSpace.API.Controllers.WorkspacesController (WorkSpace.API).
+2026-03-17 16:54:38 [INF] SQL Query: SELECT * FROM workspaces WHERE room_id=@RoomId | Params: {"RoomId":2}
+2026-03-17 16:54:38 [INF] SQL Completed in 48 ms
+2026-03-17 16:54:38 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkSpace.Domain.Entities.Workspace, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 16:54:38 [INF] Executed action WorkSpace.API.Controllers.WorkspacesController.GetByRoom (WorkSpace.API) in 72.6801ms
+2026-03-17 16:54:38 [INF] Executed endpoint 'WorkSpace.API.Controllers.WorkspacesController.GetByRoom (WorkSpace.API)'
+2026-03-17 16:54:38 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/workspaces/room/2 - 200 null application/json; charset=utf-8 84.3045ms
+2026-03-17 16:55:37 [INF] Request starting HTTP/1.1 POST http://localhost:5042/api/workspaces - application/json 120
+2026-03-17 16:55:37 [INF] Executing endpoint 'WorkSpace.API.Controllers.WorkspacesController.Create (WorkSpace.API)'
+2026-03-17 16:55:37 [INF] Route matched with {action = "Create", controller = "Workspaces"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(WorkSpace.Domain.Entities.Workspace) on controller WorkSpace.API.Controllers.WorkspacesController (WorkSpace.API).
+2026-03-17 16:55:37 [INF] SQL Scalar: 
+            INSERT INTO workspaces(room_id, name, type, created_at)
+            VALUES (@RoomId, @Name, @Type, now())
+            RETURNING id;
+         | Params: {"Id":3,"RoomId":0,"Name":"Table 3","Type":"meeting","CreatedAt":"0001-01-01T00:00:00.0000000","$type":"Workspace"}
+2026-03-17 16:55:37 [ERR] SQL ERROR: 
+            INSERT INTO workspaces(room_id, name, type, created_at)
+            VALUES (@RoomId, @Name, @Type, now())
+            RETURNING id;
+        
+Npgsql.PostgresException (0x80004005): 23503: INSERT или UPDATE в таблице "workspaces" нарушает ограничение внешнего ключа "workspaces_room_id_fkey"
+
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.<ReadMessage>g__ReadMessageSequential|49_0(NpgsqlConnector connector, Boolean async)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteScalar(Boolean async, CancellationToken cancellationToken)
+   at Dapper.SqlMapper.ExecuteScalarImplAsync[T](IDbConnection cnn, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 1242
+   at DapperLoggingExtensions.ExecuteScalarWithLogAsync[T](IDbConnection db, String sql, Object param, ILogger logger) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/Extensions/DapperLoggingExtensions.cs:line 50
+  Exception data:
+    Severity: ОШИБКА
+    SqlState: 23503
+    MessageText: INSERT или UPDATE в таблице "workspaces" нарушает ограничение внешнего ключа "workspaces_room_id_fkey"
+    Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+    SchemaName: public
+    TableName: workspaces
+    ConstraintName: workspaces_room_id_fkey
+    File: ri_triggers.c
+    Line: 2772
+    Routine: ri_ReportViolation
+2026-03-17 16:55:37 [ERR] Error creating workspace
+Npgsql.PostgresException (0x80004005): 23503: INSERT или UPDATE в таблице "workspaces" нарушает ограничение внешнего ключа "workspaces_room_id_fkey"
+
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.<ReadMessage>g__ReadMessageSequential|49_0(NpgsqlConnector connector, Boolean async)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteScalar(Boolean async, CancellationToken cancellationToken)
+   at Dapper.SqlMapper.ExecuteScalarImplAsync[T](IDbConnection cnn, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 1242
+   at DapperLoggingExtensions.ExecuteScalarWithLogAsync[T](IDbConnection db, String sql, Object param, ILogger logger) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/Extensions/DapperLoggingExtensions.cs:line 50
+   at WorkSpace.Infrastructure.Services.WorkspaceService.CreateAsync(Workspace workspace) in /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.Infrastructure/Services/WorkspaceService.cs:line 58
+  Exception data:
+    Severity: ОШИБКА
+    SqlState: 23503
+    MessageText: INSERT или UPDATE в таблице "workspaces" нарушает ограничение внешнего ключа "workspaces_room_id_fkey"
+    Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+    SchemaName: public
+    TableName: workspaces
+    ConstraintName: workspaces_room_id_fkey
+    File: ri_triggers.c
+    Line: 2772
+    Routine: ri_ReportViolation
+2026-03-17 16:55:37 [INF] Executing BadRequestObjectResult, writing value of type 'WorkSpace.Domain.Dtos.ActionService`1[[WorkSpace.Domain.Entities.Workspace, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 16:55:37 [INF] Executed action WorkSpace.API.Controllers.WorkspacesController.Create (WorkSpace.API) in 594.5694ms
+2026-03-17 16:55:37 [INF] Executed endpoint 'WorkSpace.API.Controllers.WorkspacesController.Create (WorkSpace.API)'
+2026-03-17 16:55:37 [INF] Request finished HTTP/1.1 POST http://localhost:5042/api/workspaces - 400 null application/json; charset=utf-8 625.7172ms
+2026-03-17 16:56:02 [INF] Request starting HTTP/1.1 POST http://localhost:5042/api/workspaces - application/json 120
+2026-03-17 16:56:02 [INF] Executing endpoint 'WorkSpace.API.Controllers.WorkspacesController.Create (WorkSpace.API)'
+2026-03-17 16:56:02 [INF] Route matched with {action = "Create", controller = "Workspaces"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(WorkSpace.Domain.Entities.Workspace) on controller WorkSpace.API.Controllers.WorkspacesController (WorkSpace.API).
+2026-03-17 16:56:02 [INF] SQL Scalar: 
+            INSERT INTO workspaces(room_id, name, type, created_at)
+            VALUES (@RoomId, @Name, @Type, now())
+            RETURNING id;
+         | Params: {"Id":3,"RoomId":3,"Name":"Table 3","Type":"meeting","CreatedAt":"0001-01-01T00:00:00.0000000","$type":"Workspace"}
+2026-03-17 16:56:03 [INF] SQL Completed in 484 ms
+2026-03-17 16:56:03 [INF] Executing OkObjectResult, writing value of type 'WorkSpace.Domain.Dtos.ActionService`1[[WorkSpace.Domain.Entities.Workspace, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 16:56:03 [INF] Executed action WorkSpace.API.Controllers.WorkspacesController.Create (WorkSpace.API) in 486.4649ms
+2026-03-17 16:56:03 [INF] Executed endpoint 'WorkSpace.API.Controllers.WorkspacesController.Create (WorkSpace.API)'
+2026-03-17 16:56:03 [INF] Request finished HTTP/1.1 POST http://localhost:5042/api/workspaces - 200 null application/json; charset=utf-8 499.6643ms
+2026-03-17 16:56:32 [INF] Request starting HTTP/1.1 POST http://localhost:5042/api/workspaces - application/json 105
+2026-03-17 16:56:32 [INF] Executing endpoint 'WorkSpace.API.Controllers.WorkspacesController.Create (WorkSpace.API)'
+2026-03-17 16:56:32 [INF] Route matched with {action = "Create", controller = "Workspaces"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(WorkSpace.Domain.Entities.Workspace) on controller WorkSpace.API.Controllers.WorkspacesController (WorkSpace.API).
+2026-03-17 16:56:32 [INF] SQL Scalar: 
+            INSERT INTO workspaces(room_id, name, type, created_at)
+            VALUES (@RoomId, @Name, @Type, now())
+            RETURNING id;
+         | Params: {"Id":0,"RoomId":3,"Name":"Table 4","Type":"meeting","CreatedAt":"0001-01-01T00:00:00.0000000","$type":"Workspace"}
+2026-03-17 16:56:32 [INF] SQL Completed in 29 ms
+2026-03-17 16:56:32 [INF] Executing OkObjectResult, writing value of type 'WorkSpace.Domain.Dtos.ActionService`1[[WorkSpace.Domain.Entities.Workspace, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 16:56:32 [INF] Executed action WorkSpace.API.Controllers.WorkspacesController.Create (WorkSpace.API) in 40.0936ms
+2026-03-17 16:56:32 [INF] Executed endpoint 'WorkSpace.API.Controllers.WorkspacesController.Create (WorkSpace.API)'
+2026-03-17 16:56:32 [INF] Request finished HTTP/1.1 POST http://localhost:5042/api/workspaces - 200 null application/json; charset=utf-8 53.2013ms
+2026-03-17 16:56:58 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/bookings/company/1 - null null
+2026-03-17 16:56:58 [INF] Executing endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 16:56:58 [INF] Route matched with {action = "GetCompany", controller = "Bookings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetCompany(Int32) on controller WorkSpace.API.Controllers.BookingsController (WorkSpace.API).
+2026-03-17 16:56:58 [INF] SQL Query: 
+            SELECT
+                id,
+                company_id AS CompanyId,
+                workspace_id AS WorkspaceId,
+                booking_date AS BookingDate,
+                start_time AS StartTime,
+                end_time AS EndTime,
+                total_price AS TotalPrice,
+                status,
+                created_at AS CreatedAt
+            FROM bookings
+            WHERE company_id = @CompanyId | Params: {"CompanyId":1}
+2026-03-17 16:56:58 [INF] SQL Completed in 10 ms
+2026-03-17 16:56:58 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkSpace.Domain.Entities.Booking, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 16:56:58 [INF] Executed action WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API) in 17.4033ms
+2026-03-17 16:56:58 [INF] Executed endpoint 'WorkSpace.API.Controllers.BookingsController.GetCompany (WorkSpace.API)'
+2026-03-17 16:56:58 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/bookings/company/1 - 200 null application/json; charset=utf-8 31.5642ms
+2026-03-17 16:58:37 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/workspaces/room/2 - null null
+2026-03-17 16:58:37 [INF] Executing endpoint 'WorkSpace.API.Controllers.WorkspacesController.GetByRoom (WorkSpace.API)'
+2026-03-17 16:58:37 [INF] Route matched with {action = "GetByRoom", controller = "Workspaces"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetByRoom(Int32) on controller WorkSpace.API.Controllers.WorkspacesController (WorkSpace.API).
+2026-03-17 16:58:37 [INF] SQL Query: SELECT * FROM workspaces WHERE room_id=@RoomId | Params: {"RoomId":2}
+2026-03-17 16:58:37 [INF] SQL Completed in 12 ms
+2026-03-17 16:58:37 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkSpace.Domain.Entities.Workspace, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 16:58:37 [INF] Executed action WorkSpace.API.Controllers.WorkspacesController.GetByRoom (WorkSpace.API) in 13.3671ms
+2026-03-17 16:58:37 [INF] Executed endpoint 'WorkSpace.API.Controllers.WorkspacesController.GetByRoom (WorkSpace.API)'
+2026-03-17 16:58:37 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/workspaces/room/2 - 200 null application/json; charset=utf-8 19.0648ms
+2026-03-17 16:58:42 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/workspaces/room/3 - null null
+2026-03-17 16:58:42 [INF] Executing endpoint 'WorkSpace.API.Controllers.WorkspacesController.GetByRoom (WorkSpace.API)'
+2026-03-17 16:58:42 [INF] Route matched with {action = "GetByRoom", controller = "Workspaces"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetByRoom(Int32) on controller WorkSpace.API.Controllers.WorkspacesController (WorkSpace.API).
+2026-03-17 16:58:42 [INF] SQL Query: SELECT * FROM workspaces WHERE room_id=@RoomId | Params: {"RoomId":3}
+2026-03-17 16:58:42 [INF] SQL Completed in 3 ms
+2026-03-17 16:58:42 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkSpace.Domain.Entities.Workspace, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 16:58:42 [INF] Executed action WorkSpace.API.Controllers.WorkspacesController.GetByRoom (WorkSpace.API) in 10.2105ms
+2026-03-17 16:58:42 [INF] Executed endpoint 'WorkSpace.API.Controllers.WorkspacesController.GetByRoom (WorkSpace.API)'
+2026-03-17 16:58:42 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/workspaces/room/3 - 200 null application/json; charset=utf-8 17.7498ms
+2026-03-17 16:59:04 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/companies - null null
+2026-03-17 16:59:04 [INF] Executing endpoint 'WorkSpace.API.Controllers.CompaniesController.GetAll (WorkSpace.API)'
+2026-03-17 16:59:04 [INF] Route matched with {action = "GetAll", controller = "Companies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller WorkSpace.API.Controllers.CompaniesController (WorkSpace.API).
+2026-03-17 16:59:04 [INF] SQL Query: SELECT * FROM companies | Params: null
+2026-03-17 16:59:04 [INF] SQL Completed in 97 ms
+2026-03-17 16:59:04 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkSpace.Domain.Entities.Company, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 16:59:04 [INF] Executed action WorkSpace.API.Controllers.CompaniesController.GetAll (WorkSpace.API) in 124.1851ms
+2026-03-17 16:59:04 [INF] Executed endpoint 'WorkSpace.API.Controllers.CompaniesController.GetAll (WorkSpace.API)'
+2026-03-17 16:59:04 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/companies - 200 null application/json; charset=utf-8 160.3636ms
+2026-03-17 16:59:33 [INF] Request starting HTTP/1.1 POST http://localhost:5042/api/bookings - application/json 133
+2026-03-17 16:59:33 [INF] Executing endpoint 'WorkSpace.API.Controllers.BookingsController.Create (WorkSpace.API)'
+2026-03-17 16:59:33 [INF] Route matched with {action = "Create", controller = "Bookings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(WorkSpace.Domain.Dtos.CreateBookingRequest) on controller WorkSpace.API.Controllers.BookingsController (WorkSpace.API).
+2026-03-17 16:59:33 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-03-17 16:59:33 [INF] Executed action WorkSpace.API.Controllers.BookingsController.Create (WorkSpace.API) in 116.8374ms
+2026-03-17 16:59:33 [INF] Executed endpoint 'WorkSpace.API.Controllers.BookingsController.Create (WorkSpace.API)'
+2026-03-17 16:59:33 [INF] Request finished HTTP/1.1 POST http://localhost:5042/api/bookings - 400 null application/problem+json; charset=utf-8 145.147ms
+2026-03-17 17:00:08 [INF] Request starting HTTP/1.1 GET http://localhost:5042/api/workspaces/room/3 - null null
+2026-03-17 17:00:08 [INF] Executing endpoint 'WorkSpace.API.Controllers.WorkspacesController.GetByRoom (WorkSpace.API)'
+2026-03-17 17:00:08 [INF] Route matched with {action = "GetByRoom", controller = "Workspaces"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetByRoom(Int32) on controller WorkSpace.API.Controllers.WorkspacesController (WorkSpace.API).
+2026-03-17 17:00:08 [INF] SQL Query: SELECT * FROM workspaces WHERE room_id=@RoomId | Params: {"RoomId":3}
+2026-03-17 17:00:08 [INF] SQL Completed in 5 ms
+2026-03-17 17:00:08 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WorkSpace.Domain.Entities.Workspace, WorkSpace.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-17 17:00:08 [INF] Executed action WorkSpace.API.Controllers.WorkspacesController.GetByRoom (WorkSpace.API) in 8.7314ms
+2026-03-17 17:00:08 [INF] Executed endpoint 'WorkSpace.API.Controllers.WorkspacesController.GetByRoom (WorkSpace.API)'
+2026-03-17 17:00:08 [INF] Request finished HTTP/1.1 GET http://localhost:5042/api/workspaces/room/3 - 200 null application/json; charset=utf-8 18.6645ms
+2026-03-17 17:00:21 [INF] Request starting HTTP/1.1 POST http://localhost:5042/api/bookings - application/json 137
+2026-03-17 17:00:21 [INF] Executing endpoint 'WorkSpace.API.Controllers.BookingsController.Create (WorkSpace.API)'
+2026-03-17 17:00:21 [INF] Route matched with {action = "Create", controller = "Bookings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(WorkSpace.Domain.Dtos.CreateBookingRequest) on controller WorkSpace.API.Controllers.BookingsController (WorkSpace.API).
+2026-03-17 17:00:21 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-03-17 17:00:21 [INF] Executed action WorkSpace.API.Controllers.BookingsController.Create (WorkSpace.API) in 5.1303ms
+2026-03-17 17:00:21 [INF] Executed endpoint 'WorkSpace.API.Controllers.BookingsController.Create (WorkSpace.API)'
+2026-03-17 17:00:21 [INF] Request finished HTTP/1.1 POST http://localhost:5042/api/bookings - 400 null application/problem+json; charset=utf-8 19.9221ms
+2026-03-17 17:00:25 [INF] Request starting HTTP/1.1 POST http://localhost:5042/api/bookings - application/json 137
+2026-03-17 17:00:25 [INF] Executing endpoint 'WorkSpace.API.Controllers.BookingsController.Create (WorkSpace.API)'
+2026-03-17 17:00:25 [INF] Route matched with {action = "Create", controller = "Bookings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(WorkSpace.Domain.Dtos.CreateBookingRequest) on controller WorkSpace.API.Controllers.BookingsController (WorkSpace.API).
+2026-03-17 17:00:25 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-03-17 17:00:25 [INF] Executed action WorkSpace.API.Controllers.BookingsController.Create (WorkSpace.API) in 6.2725ms
+2026-03-17 17:00:25 [INF] Executed endpoint 'WorkSpace.API.Controllers.BookingsController.Create (WorkSpace.API)'
+2026-03-17 17:00:25 [INF] Request finished HTTP/1.1 POST http://localhost:5042/api/bookings - 400 null application/problem+json; charset=utf-8 18.7786ms
+2026-03-17 17:02:51 [INF] Application is shutting down...
+2026-03-17 17:03:19 [INF] Starting application
+2026-03-17 17:03:20 [INF] Now listening on: http://localhost:5042
+2026-03-17 17:03:21 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-17 17:03:21 [INF] Hosting environment: Development
+2026-03-17 17:03:21 [INF] Content root path: /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.API
+2026-03-17 17:03:31 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.html - null null
+2026-03-17 17:03:31 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.html - 304 null null 353.8761ms
+2026-03-17 17:03:31 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - null null
+2026-03-17 17:03:31 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.css - null null
+2026-03-17 17:03:31 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - null null
+2026-03-17 17:03:31 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.css - 304 null null 57.4477ms
+2026-03-17 17:03:31 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-17 17:03:31 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - 304 null null 64.9812ms
+2026-03-17 17:03:31 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.js - null null
+2026-03-17 17:03:31 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.js - 304 null null 12.1769ms
+2026-03-17 17:03:31 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - 304 null null 104.9163ms
+2026-03-17 17:03:31 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - 304 null null 24.2185ms
+2026-03-17 17:03:32 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - null null
+2026-03-17 17:03:32 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - null null
+2026-03-17 17:03:32 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - 304 null null 10.2765ms
+2026-03-17 17:03:32 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 398.6731ms
+2026-03-17 17:03:42 [INF] Request starting HTTP/1.1 POST http://localhost:5042/api/bookings - application/json 133
+2026-03-17 17:03:42 [INF] Executing endpoint 'WorkSpace.API.Controllers.BookingsController.Create (WorkSpace.API)'
+2026-03-17 17:03:42 [INF] Route matched with {action = "Create", controller = "Bookings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(WorkSpace.Domain.Dtos.CreateBookingRequest) on controller WorkSpace.API.Controllers.BookingsController (WorkSpace.API).
+2026-03-17 17:03:43 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-03-17 17:03:43 [INF] Executed action WorkSpace.API.Controllers.BookingsController.Create (WorkSpace.API) in 244.9159ms
+2026-03-17 17:03:43 [INF] Executed endpoint 'WorkSpace.API.Controllers.BookingsController.Create (WorkSpace.API)'
+2026-03-17 17:03:43 [INF] Request finished HTTP/1.1 POST http://localhost:5042/api/bookings - 400 null application/problem+json; charset=utf-8 410.5365ms
+2026-03-17 17:07:05 [INF] Application is shutting down...
+2026-03-17 17:07:47 [INF] Starting application
+2026-03-17 17:07:49 [INF] Now listening on: http://localhost:5042
+2026-03-17 17:07:49 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-17 17:07:49 [INF] Hosting environment: Development
+2026-03-17 17:07:49 [INF] Content root path: /home/hacker/C##/examWEB/Exam2_WEb/WorkSpace.API
+2026-03-17 17:07:54 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.html - null null
+2026-03-17 17:07:55 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.html - 304 null null 785.3789ms
+2026-03-17 17:07:55 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - null null
+2026-03-17 17:07:55 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.css - null null
+2026-03-17 17:07:55 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - null null
+2026-03-17 17:07:55 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui.css - 304 null null 60.5988ms
+2026-03-17 17:07:55 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-17 17:07:55 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.css - 304 null null 51.8824ms
+2026-03-17 17:07:55 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/index.js - null null
+2026-03-17 17:07:55 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/index.js - 304 null null 3.1706ms
+2026-03-17 17:07:55 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-standalone-preset.js - 304 null null 12.5347ms
+2026-03-17 17:07:55 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/swagger-ui-bundle.js - 304 null null 65.3994ms
+2026-03-17 17:07:56 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - null null
+2026-03-17 17:07:56 [INF] Request starting HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - null null
+2026-03-17 17:07:56 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/favicon-32x32.png - 304 null null 1.0629ms
+2026-03-17 17:07:57 [INF] Request finished HTTP/1.1 GET http://localhost:5042/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 1033.4175ms
+2026-03-17 17:08:57 [INF] Request starting HTTP/1.1 POST http://localhost:5042/api/bookings - application/json 218
+2026-03-17 17:08:57 [INF] Executing endpoint 'WorkSpace.API.Controllers.BookingsController.Create (WorkSpace.API)'
+2026-03-17 17:08:57 [INF] Route matched with {action = "Create", controller = "Bookings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(WorkSpace.Domain.Entities.Booking) on controller WorkSpace.API.Controllers.BookingsController (WorkSpace.API).
+2026-03-17 17:08:58 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-03-17 17:08:58 [INF] Executed action WorkSpace.API.Controllers.BookingsController.Create (WorkSpace.API) in 371.4675ms
+2026-03-17 17:08:58 [INF] Executed endpoint 'WorkSpace.API.Controllers.BookingsController.Create (WorkSpace.API)'
+2026-03-17 17:08:58 [INF] Request finished HTTP/1.1 POST http://localhost:5042/api/bookings - 400 null application/problem+json; charset=utf-8 523.1231ms
+2026-03-17 17:09:29 [INF] Application is shutting down...
